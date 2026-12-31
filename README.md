@@ -6,6 +6,24 @@ Für diese Version ist ein Zugangscode erforderlich. Über das Schloss unten lin
 
 Der Rundgang startet im 3D-Scan einer möblierten Musterwohnung. Möbel lassen sich verschieben, drehen, austauschen und über den Grundriss in andere Räume stellen. Auf Wunsch lassen sich die Einrichtung, das Licht, die Fenster- und Türstellungen sowie die Position der Vorhänge als JSON speichern und wieder laden.
 
+## Wohnung entdecken
+
+[Direkt zur Abendvorführung im Wohnzimmer](https://immo3d.activitiy.de/#phinix) · [Vorführung auf GitHub Pages](https://kevin1337pro.github.io/referenz1/#phinix)
+
+**Entdecken** führt durch zehn Stationen. Wählen Sie ein Symbol oder tippen Sie im möblierten Scan oder Modell auf den Gegenstand. Am Schlüsselbrett im Flur beginnt der Rundgang. Der Vorname für die Begrüßung ist freiwillig und bleibt auf dem Gerät. Mit dem Pfeil geht es weiter. Das Kreuz bringt Sie zurück zu Ihrem Ausgangspunkt.
+
+- Im Essbereich liegt ein Fotoalbum mit fünf Motiven aus Gladbeck, Quellen und Lizenzen. In der Küche können Sie einen Espresso aufbrühen.
+- Im kleinen Zimmer zeigt das Spielzeugauto drei Nutzungen. Am Wecker im Schlafzimmer stellen Sie die Tageszeit ein.
+- Der Kosmetikspiegel im Bad bietet drei Lichtvarianten. Die Pflanze im Gäste-WC zeigt verschiedene Wandverkleidungen.
+- Im rekonstruierten Abstellraum lässt sich ein Regal mit Kisten ausprobieren. Das Fernglas auf dem Balkon vergrößert die simulierte Aussicht und öffnet Fotos von Ausflugszielen.
+- Im Wohnzimmer läuft der PHINIX-Spot auf dem Fernseher. Die Videoauswahl bringt ihn nach einem Programmwechsel zurück. Bei Dunkelheit fällt ein schwacher, dem Bild angepasster Lichtschein auf die Umgebung.
+
+Die Einrichtungsvorschläge sind vorübergehende Ansichten. Die am Wecker gewählte Uhrzeit bleibt für die jeweilige Ansicht eingestellt. Die Entdeckungen werden in der Leeransicht ausgeblendet.
+
+**Licht** bietet einen Regler für die Zeit von 5 bis 24 Uhr. „Tageslauf“ spielt einen Sommertag in rund 48 Sekunden ab. Die Sonne wandert, die Lichtfarbe ändert sich und abends werden die Lampen heller. Der Verlauf ist eine Simulation. Lage, Sonnenstunden und Verschattung des realen Gebäudes sind daraus nicht abzulesen. Schatten aus der ursprünglichen Aufnahme bleiben teilweise sichtbar.
+
+**Ton** schaltet die räumlich verteilten Umgebungsgeräusche ein. Hören Sie mit Kopfhörern, drehen Sie sich oder öffnen Sie ein Fenster. Die Lautstärke lässt sich unter „Licht“ oder „Entdecken“ einstellen. Der Fernseher hat eine eigene Tonsteuerung. Beim Start sind beide stumm.
+
 ## Im Wohnzimmer
 
 In der Raumwahl zeigt „Sitzecke“ im ursprünglichen Scan den Couchtisch aus der Nähe. Der Brief mit dem PHINIX-Siegel und der Messingschlüssel lassen sich direkt oder über ihre runden Symbole auswählen. Ein Tipp genügt.
@@ -42,7 +60,7 @@ GitHub Pages stellt die verschlüsselte Tour mit den lokalen Funktionen bereit. 
 - **Abstellraum** — Im Flur die Tür rechts neben dem Wohnungseingang öffnen und mit W hineingehen. Auf dem Handy im Grundriss oder in der Raumliste „Abstellraum“ auswählen. Unter „Im Raum“ lassen sich ein Regal und ein Sideboard ausprobieren.
 - **Balkon** — Im Grundriss „Balkon“ auswählen oder die Balkontür direkt im Wohnzimmer öffnen. Im Scan sehen Sie Steinplatten, im Modell einen Holzbelag. Für die Oberflächen erzeugt die Webansicht Detailtexturen mit bis zu 4096 × 4096 Pixeln. Geräte mit begrenzten Ressourcen verwenden eine 2048er-Variante. Der 3D-Export enthält die Geometrie und die Basismaterialien.
 - **Licht** — Über das Lichtsymbol eine Stimmung wählen und Helligkeit, Wärme sowie Sonneneinfall einstellen.
-- **Fernseher** — Im möblierten Scan und Modell öffnen Sie die Fernbedienung mit einem Klick auf den Bildschirm oder über „Wohnung“ und „Fernseher“. Wechseln Sie zwischen den lokal animierten Programmen „Abend am See“, „Kaminfeuer“ und „Polarlicht“. Antippen pausiert das Bild oder setzt es fort. Über das Lautsprechersymbol hören Sie Umgebungsgeräusche. Der Ton ist beim Start aus. Über × kehren Sie zu Ihrem Standort zurück.
+- **Fernseher** — Im möblierten Scan und Modell öffnen Sie die Fernbedienung mit einem Klick auf den Bildschirm oder über „Wohnung“ und „Fernseher“. Der PHINIX-Spot läuft zunächst in Dauerschleife. Wechseln Sie mit den Pfeiltasten zwischen den lokal animierten Programmen „Abend am See“, „Kaminfeuer“ und „Polarlicht“. Antippen pausiert das Bild oder setzt es fort. Über das Lautsprechersymbol schalten Sie den Fernsehton ein. Der Ton ist beim Start aus. Über × kehren Sie zu Ihrem Standort zurück.
 - **Eigene Videos** — Mit der Videotaste neben dem Programmnamen wählen Sie eine lokale Datei aus. Für den Rundgang empfehlen wir MP4 mit H.264. Das Video läuft zunächst stumm in Dauerschleife. Über die Zeitleiste springen Sie zu einer Szene. Die Datei bleibt im Browser und wird beim Neuladen oder Sperren der Tour freigegeben.
 - **YouTube** — In der Online-Tour einen Videolink in die Videoauswahl einfügen. Erst „YouTube laden“ verbindet den Fernseher mit dem eingebetteten Player. Die Wiedergabe setzt eine Internetverbindung und die Freigabe zur Einbettung voraus. Über „Tour-Link“ kopieren Sie den Besichtigungslink mit der Video-ID und einer optionalen Startzeit. Der Zugangscode ist separat. Gäste können sich für das Video entscheiden oder direkt die Wohnung erkunden.
 - **360°-Rundflug** — Wählen Sie „360°“ im Grundriss oder „360°-Rundflug“ unter „Wohnung“. Die Kamera umkreist die offene Wohnung in etwa 20 Sekunden. Mit der Pausentaste halten Sie die Ansicht an. Ein Tipp auf „1×“ wechselt zwischen normalem, anderthalbfachem und halbem Tempo. Nach einer Runde, mit × oder mit der Escape-Taste kehren Sie zum Ausgangspunkt zurück.
