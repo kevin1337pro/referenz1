@@ -31,9 +31,10 @@ GitHub Pages stellt die verschlüsselte Tour mit den lokalen Funktionen bereit. 
 
 ## Steuerung
 
-- **Rundgang** — Auf den freien Boden klicken oder tippen, um dorthin zu gehen. Zum Umsehen das Bild ziehen. Alternativ einen Raum auswählen oder am Computer mit W, A, S und D gehen. Esc stoppt die Bewegung.
+- **Analogstick** — Im 3D-Scan und im Modell den PHINIX-Stick unten links in die gewünschte Richtung ziehen. Nach oben geht es immer in Blickrichtung. Je weiter Sie den Stick auslenken, desto schneller gehen Sie. Beim Loslassen bleiben Sie stehen. Mit dem zweiten Daumen über das Bild wischen, um sich beim Gehen umzusehen.
+- **Rundgang** — Alternativ zum Gehen auf eine freie Stelle am Boden tippen, einen Raum auswählen oder am Computer die Pfeiltasten bzw. W, A, S und D nutzen. Zum Umsehen das Bild ziehen. Esc stoppt die Bewegung.
 - **Möbel bewegen** — Zuerst ein Möbel antippen oder anklicken. Beim zweiten Kontakt können Sie es ziehen. Zwei einzelne Klicks oder Tipps öffnen die Bearbeitung. Ein Wisch ohne vorherige Auswahl dreht die Ansicht. Zum Abbrechen ins Leere tippen oder Esc drücken.
-- **Steuerung** — Auf dem Smartphone erscheint der PHINIX-Cursor schon beim Start und folgt dem Finger. In der linken Leiste die Klicknavigation, den PHINIX-Cursor, das Drehen am Bildrand sowie die Sichtbarkeit von Bedienelementen einstellen. Hier finden Sie auch Vollbild und Export.
+- **Steuerung** — In der linken Leiste können Sie unter „Steuerung“ den Analogstick ein- und ausblenden, die Klicknavigation und das Drehen am Bildrand einstellen und weitere Bedienelemente auswählen. Hier finden Sie auch Vollbild und Export.
 - **Fenster** — „Fenster“ in der linken Leiste öffnet die Steuerung für die fünf Fenster und die Balkontür. Im Scan wechseln Sie per Klick auf einen Fenstergriff zwischen Kippstellung, offen und geschlossen.
 - **Vorhänge** — Im Wohnzimmer, Schlafzimmer und kleinen Zimmer den Stoff direkt ziehen oder unter „Fenster“ den Schieberegler nutzen. Beim Zuziehen schließt sich der Flügel und der Lichteinfall nimmt ab.
 - **Abstellraum** — Im Flur die Tür rechts neben dem Wohnungseingang öffnen und mit W hineingehen. Auf dem Handy im Grundriss oder in der Raumliste „Abstellraum“ auswählen. Unter „Im Raum“ lassen sich ein Regal und ein Sideboard ausprobieren.
