@@ -6,6 +6,25 @@ Für diese Version ist ein Zugangscode erforderlich. Über das Schloss unten lin
 
 Der Rundgang startet im 3D-Scan einer möblierten Musterwohnung. Möbel lassen sich verschieben, drehen, austauschen und über den Grundriss in andere Räume stellen. Auf Wunsch lassen sich die Einrichtung, das Licht, die Fenster- und Türstellungen sowie die Position der Vorhänge als JSON speichern und wieder laden.
 
+## Wohnung und Besichtigung
+
+Im linken Menü öffnet **Wohnung** die neuen Funktionen.
+
+- **Passt mein Sofa?** prüft die Maße von Sofa, Ecksofa, Sessel, Regal und Schrank in Scan und Modell. Hinweise zu Hindernissen und Dachschrägen beruhen auf gerundeten Modellmaßen. Türschwenkbereiche und Transportwege bitte vor Ort prüfen.
+- **Wohnung leer anzeigen** blendet die bewegliche Einrichtung aus. Flächen hinter den Möbeln wurden rekonstruiert. Küche und Bad bleiben sichtbar. Die beiden Einrichtungsvarianten lassen sich getrennt bearbeiten und zusammen in einer Projektdatei speichern.
+- **Exposé** zeigt Grundriss und geschätzte Bodenmaße. Die Datei lässt sich speichern und drucken. Die Darstellung der Musterwohnung ist kein konkretes Mietangebot. Die Flächen sind keine Wohnflächenberechnung.
+- **Termin anfragen** erstellt einen lokalen Nachrichtenentwurf. Zum Versenden müssen Sie in Ihrer Mail-App selbst einen Empfänger eintragen und die Nachricht abschicken.
+
+### Live-Tour
+
+[Auf immo3d.activitiy.de](https://immo3d.activitiy.de/) können Sie zusätzlich eine gemeinsame Führung starten. Teilen Sie den Einladungslink und den Besichtigungscode separat. Gäste folgen der 3D-Ansicht und kehren nach dem Beenden zu ihrem Entwurf zurück. Die Führung überträgt weder Ton noch Bild der Webcam.
+
+Sie können dort auch einen Terminwunsch mit Datum und Uhrzeit übermitteln. Persönliche Angaben aus Ihrem Entwurf bleiben auf Ihrem Gerät. Der Terminwunsch ist keine Buchung. Die Besuchsstatistik ist freiwillig und zunächst ausgeschaltet. Besuchsdaten und Terminwünsche werden für bis zu 30 Tage gespeichert. Für den Vermieterbereich ist ein eigener Code erforderlich.
+
+GitHub Pages stellt die verschlüsselte Tour mit den lokalen Funktionen bereit. Die aktuelle Verwaltung, Mietangaben, Übermittlung von Terminwünschen und gemeinsame Führungen sind über die Live-Tour erreichbar.
+
+## Steuerung
+
 - **Rundgang** — Auf den freien Boden klicken oder tippen, um dorthin zu gehen. Zum Umsehen das Bild ziehen. Alternativ einen Raum auswählen oder am Computer mit W, A, S und D gehen. Esc stoppt die Bewegung.
 - **Steuerung** — In der linken Leiste die Klicknavigation, den PHINIX-Cursor, das Drehen am Bildrand sowie die Sichtbarkeit von Bedienelementen einstellen. Hier finden Sie auch Vollbild und Export.
 - **Fenster** — „Fenster“ in der linken Leiste öffnet die Steuerung für die fünf Fenster und die Balkontür. Im Scan wechseln Sie per Klick auf einen Fenstergriff zwischen Kippstellung, offen und geschlossen.
