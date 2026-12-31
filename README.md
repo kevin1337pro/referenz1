@@ -6,6 +6,12 @@ Für diese Version ist ein Zugangscode erforderlich. Über das Schloss unten lin
 
 Der Rundgang startet im 3D-Scan einer möblierten Musterwohnung. Möbel lassen sich verschieben, drehen, austauschen und über den Grundriss in andere Räume stellen. Auf Wunsch lassen sich die Einrichtung, das Licht, die Fenster- und Türstellungen sowie die Position der Vorhänge als JSON speichern und wieder laden.
 
+## Im Wohnzimmer
+
+In der Raumwahl zeigt „Sitzecke“ im ursprünglichen Scan den Couchtisch aus der Nähe. Der Brief mit dem PHINIX-Siegel und der Messingschlüssel lassen sich direkt oder über ihre runden Symbole auswählen. Ein Tipp genügt.
+
+Der Brief erzählt von der Maschinenhalle. Der Schlüssel öffnet den Stadtteilführer mit Verbindungen ab Gladbeck-Zweckel, einer Radroute, Führungen und einem offenen Treff für Kinder und Jugendliche. Sie finden ihn auch unter „Wohnung“ und „Rund um Zweckel“. Die eingebundenen Hinweise sind offline verfügbar. Die Links zu lokalen Anbietern benötigen eine Internetverbindung.
+
 ## Wohnung und Besichtigung
 
 Im linken Menü öffnet **Wohnung** die neuen Funktionen.
@@ -26,11 +32,12 @@ GitHub Pages stellt die verschlüsselte Tour mit den lokalen Funktionen bereit. 
 ## Steuerung
 
 - **Rundgang** — Auf den freien Boden klicken oder tippen, um dorthin zu gehen. Zum Umsehen das Bild ziehen. Alternativ einen Raum auswählen oder am Computer mit W, A, S und D gehen. Esc stoppt die Bewegung.
-- **Steuerung** — In der linken Leiste die Klicknavigation, den PHINIX-Cursor, das Drehen am Bildrand sowie die Sichtbarkeit von Bedienelementen einstellen. Hier finden Sie auch Vollbild und Export.
+- **Möbel bewegen** — Zuerst ein Möbel antippen oder anklicken. Beim zweiten Kontakt können Sie es ziehen. Zwei einzelne Klicks oder Tipps öffnen die Bearbeitung. Ein Wisch ohne vorherige Auswahl dreht die Ansicht. Zum Abbrechen ins Leere tippen oder Esc drücken.
+- **Steuerung** — Auf dem Smartphone erscheint der PHINIX-Cursor schon beim Start und folgt dem Finger. In der linken Leiste die Klicknavigation, den PHINIX-Cursor, das Drehen am Bildrand sowie die Sichtbarkeit von Bedienelementen einstellen. Hier finden Sie auch Vollbild und Export.
 - **Fenster** — „Fenster“ in der linken Leiste öffnet die Steuerung für die fünf Fenster und die Balkontür. Im Scan wechseln Sie per Klick auf einen Fenstergriff zwischen Kippstellung, offen und geschlossen.
 - **Vorhänge** — Im Wohnzimmer, Schlafzimmer und kleinen Zimmer den Stoff direkt ziehen oder unter „Fenster“ den Schieberegler nutzen. Beim Zuziehen schließt sich der Flügel und der Lichteinfall nimmt ab.
 - **Abstellraum** — Im Flur die Tür rechts neben dem Wohnungseingang öffnen und mit W hineingehen. Auf dem Handy im Grundriss oder in der Raumliste „Abstellraum“ auswählen. Unter „Im Raum“ lassen sich ein Regal und ein Sideboard ausprobieren.
-- **Balkon** — Im Grundriss „Balkon“ auswählen oder die Balkontür direkt im Wohnzimmer öffnen.
+- **Balkon** — Im Grundriss „Balkon“ auswählen oder die Balkontür direkt im Wohnzimmer öffnen. Im Scan sehen Sie Steinplatten, im Modell einen Holzbelag. Für die Oberflächen erzeugt die Webansicht Detailtexturen mit bis zu 4096 × 4096 Pixeln. Geräte mit begrenzten Ressourcen verwenden eine 2048er-Variante. Der 3D-Export enthält die Geometrie und die Basismaterialien.
 - **Licht** — Über das Lichtsymbol eine Stimmung wählen und Helligkeit, Wärme sowie Sonneneinfall einstellen.
 - **Modell** — Küchenfronten ändern, Schränke öffnen und Licht sowie Fernseher schalten.
 
