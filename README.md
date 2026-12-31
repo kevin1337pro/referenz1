@@ -17,7 +17,7 @@ Der Brief erzählt von der Maschinenhalle. Der Schlüssel öffnet den Stadtteilf
 Im linken Menü öffnet **Wohnung** die neuen Funktionen.
 
 - **Passt mein Sofa?** prüft die Maße von Sofa, Ecksofa, Sessel, Regal und Schrank in Scan und Modell. Hinweise zu Hindernissen und Dachschrägen beruhen auf gerundeten Modellmaßen. Türschwenkbereiche und Transportwege bitte vor Ort prüfen.
-- **Wohnung leer anzeigen** blendet die bewegliche Einrichtung aus. Flächen hinter den Möbeln wurden rekonstruiert. Küche und Bad bleiben sichtbar. Die beiden Einrichtungsvarianten lassen sich getrennt bearbeiten und zusammen in einer Projektdatei speichern.
+- **Wohnung leer anzeigen** blendet die Möbel, die Einbauküche mit Geräten und die Sanitärobjekte im Hauptbad aus. Verdeckte Flächen sind rekonstruiert. Das separate Gäste-WC bleibt eingerichtet. Scan und Modell haben je eine eigene Leeransicht. Mit „Einrichtung zurückholen“ wechseln Sie zum möblierten Entwurf zurück.
 - **Exposé** zeigt Grundriss und geschätzte Bodenmaße. Die Datei lässt sich speichern und drucken. Die Darstellung der Musterwohnung ist kein konkretes Mietangebot. Die Flächen sind keine Wohnflächenberechnung.
 - **Termin anfragen** erstellt einen lokalen Nachrichtenentwurf. Zum Versenden müssen Sie in Ihrer Mail-App selbst einen Empfänger eintragen und die Nachricht abschicken.
 
@@ -42,6 +42,7 @@ GitHub Pages stellt die verschlüsselte Tour mit den lokalen Funktionen bereit. 
 - **Abstellraum** — Im Flur die Tür rechts neben dem Wohnungseingang öffnen und mit W hineingehen. Auf dem Handy im Grundriss oder in der Raumliste „Abstellraum“ auswählen. Unter „Im Raum“ lassen sich ein Regal und ein Sideboard ausprobieren.
 - **Balkon** — Im Grundriss „Balkon“ auswählen oder die Balkontür direkt im Wohnzimmer öffnen. Im Scan sehen Sie Steinplatten, im Modell einen Holzbelag. Für die Oberflächen erzeugt die Webansicht Detailtexturen mit bis zu 4096 × 4096 Pixeln. Geräte mit begrenzten Ressourcen verwenden eine 2048er-Variante. Der 3D-Export enthält die Geometrie und die Basismaterialien.
 - **Licht** — Über das Lichtsymbol eine Stimmung wählen und Helligkeit, Wärme sowie Sonneneinfall einstellen.
+- **Schrankspiegel** — Wählen Sie im möblierten Schlafzimmer „Spiegel“ für den Blick auf die rechte Schranktür und „Zurück“ für die Zimmeransicht. Der Spiegel reagiert im Rundgang auf die eigene Position und zeigt im GLB-Export eine statische Glasfläche.
 - **Modell** — Küchenfronten ändern, Schränke öffnen und Licht sowie Fernseher schalten.
 
 Der Abstellraum wurde innen nicht gescannt. Seine Position und Breite folgen dem Grundriss. Raumtiefe und Dachschräge sind anhand des benachbarten Schlafzimmers geschätzt. Die Ausstattung ist beispielhaft.
