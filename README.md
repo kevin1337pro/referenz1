@@ -6,15 +6,17 @@ Für diese Version ist ein Zugangscode erforderlich. Über das Schloss unten lin
 
 Der Rundgang startet im 3D-Scan einer möblierten Musterwohnung. Möbel lassen sich verschieben, drehen, austauschen und über den Grundriss in andere Räume stellen. Auf Wunsch lassen sich die Einrichtung, das Licht, die Fenster- und Türstellungen sowie die Position der Vorhänge als JSON speichern und wieder laden.
 
-Oben im 3D-Scan wechseln Sie mit **Möbliert** und **Leer** direkt zwischen beiden Ansichten. Perspektive und die jeweilige Einrichtung bleiben dabei erhalten. Der Hinweis „Rekonstruiert“ kennzeichnet ergänzte Flächen. In der Leeransicht lassen sich die Maserung des Steinzeugbodens, der feine Wandputz und die Fliesen in Küche und Bad gut erkennen.
+Oben im 3D-Scan wechseln Sie mit **Möbliert** und **Leer** direkt zwischen beiden Ansichten. Die Möbel blenden sich in beide Richtungen weich ein und aus. Perspektive und beide Entwürfe bleiben erhalten. Bei aktivierter Systemeinstellung „Bewegung reduzieren“ wechselt die Ansicht sofort. Der Hinweis „Rekonstruiert“ kennzeichnet ergänzte Flächen. In der Leeransicht lassen sich die Maserung des Steinzeugbodens, der feine Wandputz und die Fliesen in Küche und Bad gut erkennen.
 
 ## Wohnung entdecken
 
-[Direkt zu den Entdeckungen](https://immo3d.activitiy.de/#entdecken) · [Entdeckungen auf GitHub Pages](https://kevin1337pro.github.io/referenz1/#entdecken)
+[Direkt zu den Entdeckungen](https://immo3d.activitiy.de/?v=18#entdecken) · [Entdeckungen auf GitHub Pages](https://kevin1337pro.github.io/referenz1/?v=18#entdecken)
 
-[Sitzecke mit Brief und Schlüssel öffnen](https://immo3d.activitiy.de/?v=17#sitzecke) · [Sitzecke auf GitHub Pages](https://kevin1337pro.github.io/referenz1/?v=17#sitzecke)
+[Sitzecke mit Brief und Schlüssel öffnen](https://immo3d.activitiy.de/?v=18#sitzecke) · [Sitzecke auf GitHub Pages](https://kevin1337pro.github.io/referenz1/?v=18#sitzecke)
 
-Im möblierten 3D-Scan pulsiert um noch unentdeckte Fundstücke ein warmer Lichtsaum. Sobald Sie einen Gegenstand öffnen, erlischt sein Licht für den Rest dieses Rundgangs. Sie können ihn jederzeit wieder aufrufen. Brief und Schlüssel auf dem Couchtisch zählen getrennt voneinander und zusätzlich zu den zehn Stationen. Eine neu geladene Tour startet wieder mit allen Fundstücken.
+Im möblierten 3D-Scan pulsiert um noch unentdeckte Fundstücke ein warmer Lichtsaum. Sobald Sie einen Gegenstand öffnen, erlischt sein Licht. Sie können ihn jederzeit wieder aufrufen. Brief und Schlüssel auf dem Couchtisch zählen getrennt voneinander und zusätzlich zu den zehn Stationen. Eine neu geladene Tour startet wieder mit allen Fundstücken.
+
+Unter **Entdecken** wird **Entdeckungen zurücksetzen** aktiv, sobald Sie etwas gefunden haben. Damit beginnen alle zehn Stationen sowie Brief und Schlüssel von vorn. Sie bleiben am selben Ort. Die Einrichtung, die Tageszeit und Ihre Einstellung für „Fundstücke beleuchten“ bleiben erhalten.
 
 Die Beleuchtung ist beim ersten Besuch eingeschaltet. Bei aktivierter Einstellung „Bewegung reduzieren“ leuchtet der Umriss gleichmäßig. Unter **Entdecken** oder **Steuerung** schalten Sie **Fundstücke beleuchten** ein und aus. Die Auswahl bleibt in diesem Browser für die jeweilige Website gespeichert, sofern die Speichereinstellungen das zulassen. Die runden Symbole lassen sich separat unter **Steuerung** mit **Interaktive Punkte** ausblenden.
 
