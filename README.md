@@ -10,6 +10,12 @@ Der Rundgang startet im 3D-Scan einer möblierten Musterwohnung. Möbel lassen s
 
 [Direkt zu den Entdeckungen](https://immo3d.activitiy.de/#entdecken) · [Entdeckungen auf GitHub Pages](https://kevin1337pro.github.io/referenz1/#entdecken)
 
+[Sitzecke mit Brief und Schlüssel öffnen](https://immo3d.activitiy.de/#sitzecke) · [Sitzecke auf GitHub Pages](https://kevin1337pro.github.io/referenz1/#sitzecke)
+
+Im möblierten 3D-Scan hebt ein warmer Lichtsaum die zehn Fundstücke sowie Brief und Schlüssel auf dem Couchtisch hervor. Er ist beim ersten Besuch eingeschaltet. Unter **Entdecken** oder **Steuerung** schalten Sie **Fundstücke beleuchten** ein und aus. Die Auswahl bleibt in diesem Browser für die jeweilige Website gespeichert, sofern die Speichereinstellungen das zulassen. Die runden Symbole lassen sich separat unter **Steuerung** mit **Interaktive Punkte** ausblenden.
+
+Der Lichtsaum wird bei Dunkelheit schwächer. Beim Öffnen eines Fundstücks oder des Fernsehers, in der Leeransicht und im Grundriss bleibt er ausgeblendet. Die Beleuchtung der Wohnung und der Lichtschein des laufenden Fernsehers bleiben davon unberührt.
+
 Mit **Detail** sehen Sie die Oberflächen, Bedienelemente und beweglichen Teile aus der Nähe. **Im Raum** zeigt dieselben Gegenstände zusammen mit Wänden, Arbeitsflächen und Möbeln. Oben stehen gerundete Modellmaße der ergänzten Objekte. Für die Küchenmaschine sind es beispielsweise 35 cm Höhe, für das Spielzeugauto 18 cm Länge. Verbindliche Aufmaße vor Ort bleiben für die Einrichtung erforderlich.
 
 [Direkt zur Abendvorführung im Wohnzimmer](https://immo3d.activitiy.de/#phinix) · [Vorführung auf GitHub Pages](https://kevin1337pro.github.io/referenz1/#phinix)
