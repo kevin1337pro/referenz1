@@ -8,13 +8,17 @@ Der Rundgang startet im 3D-Scan einer möblierten Musterwohnung. Möbel lassen s
 
 ## Wohnung entdecken
 
+[Direkt zu den Entdeckungen](https://immo3d.activitiy.de/#entdecken) · [Entdeckungen auf GitHub Pages](https://kevin1337pro.github.io/referenz1/#entdecken)
+
+Mit **Detail** sehen Sie die Oberflächen, Bedienelemente und beweglichen Teile aus der Nähe. **Im Raum** zeigt dieselben Gegenstände zusammen mit Wänden, Arbeitsflächen und Möbeln. Oben stehen gerundete Modellmaße der ergänzten Objekte. Für die Küchenmaschine sind es beispielsweise 35 cm Höhe, für das Spielzeugauto 18 cm Länge. Verbindliche Aufmaße vor Ort bleiben für die Einrichtung erforderlich.
+
 [Direkt zur Abendvorführung im Wohnzimmer](https://immo3d.activitiy.de/#phinix) · [Vorführung auf GitHub Pages](https://kevin1337pro.github.io/referenz1/#phinix)
 
 **Entdecken** führt durch zehn Stationen. Wählen Sie ein Symbol oder tippen Sie im möblierten Scan oder Modell auf den Gegenstand. Am Schlüsselbrett im Flur beginnt der Rundgang. Der Vorname für die Begrüßung ist freiwillig und bleibt auf dem Gerät. Mit dem Pfeil geht es weiter. Das Kreuz bringt Sie zurück zu Ihrem Ausgangspunkt.
 
-- Im Essbereich liegt ein Fotoalbum mit fünf Motiven aus Gladbeck, Quellen und Lizenzen. In der Küche können Sie einen Espresso aufbrühen.
-- Im kleinen Zimmer zeigt das Spielzeugauto drei Nutzungen. Am Wecker im Schlafzimmer stellen Sie die Tageszeit ein.
-- Der Kosmetikspiegel im Bad bietet drei Lichtvarianten. Die Pflanze im Gäste-WC zeigt verschiedene Wandverkleidungen.
+- Im Essbereich liegt ein Fotoalbum mit fünf Motiven aus Gladbeck, Quellen und Lizenzen. Im aufgeschlagenen Album sind die Maschinenhalle Zweckel und das Wasserschloss Wittringen abgebildet. Am Siebträger in der Küche können Sie den Druckzeiger und die sich füllende Espressotasse beobachten.
+- Im kleinen Zimmer zeigt das Spielzeugauto drei Nutzungen. Am Wecker im Schlafzimmer stellen Sie die Tageszeit ein. Die Zeiger folgen der gewählten Uhrzeit.
+- Der Kosmetikspiegel im Bad spiegelt den Raum aus Ihrem Blickwinkel. Das Ringlicht hat drei Lichtstimmungen. Die Pflanze im Gäste-WC zeigt verschiedene Wandverkleidungen.
 - Im rekonstruierten Abstellraum lässt sich ein Regal mit Kisten ausprobieren. Das Fernglas auf dem Balkon vergrößert die simulierte Aussicht und öffnet Fotos von Ausflugszielen.
 - Im Wohnzimmer läuft der PHINIX-Spot auf dem Fernseher. Die Videoauswahl bringt ihn nach einem Programmwechsel zurück. Bei Dunkelheit fällt ein schwacher, dem Bild angepasster Lichtschein auf die Umgebung.
 
